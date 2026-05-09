@@ -1,2 +1,1 @@
 //This project demonstrates the concept of Inheritance in Java by creating an Employee Management System.
-//The system manages different types of employees while avoiding code duplication using a base class and subclasses.
